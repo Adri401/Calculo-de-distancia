@@ -1,0 +1,20 @@
+C:\Users\User\Desktop\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\bin\Debug\Calculo de distancia entre 2 puntos.exe.config
+C:\Users\User\Desktop\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\bin\Debug\Calculo de distancia entre 2 puntos.exe
+C:\Users\User\Desktop\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\bin\Debug\Calculo de distancia entre 2 puntos.pdb
+C:\Users\User\Desktop\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\obj\Debug\Calculo de distancia entre 2 puntos.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\obj\Debug\Calculo_de_distancia_entre_2_puntos.Form1.resources
+C:\Users\User\Desktop\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\obj\Debug\Calculo_de_distancia_entre_2_puntos.Properties.Resources.resources
+C:\Users\User\Desktop\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\obj\Debug\Calculo de distancia entre 2 puntos.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\obj\Debug\Calculo de distancia entre 2 puntos.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\obj\Debug\Calculo de distancia entre 2 puntos.exe
+C:\Users\User\Desktop\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\obj\Debug\Calculo de distancia entre 2 puntos.pdb
+C:\Users\Adriana\Desktop\PRACTICA 3\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\bin\Debug\Calculo de distancia entre 2 puntos.exe.config
+C:\Users\Adriana\Desktop\PRACTICA 3\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\bin\Debug\Calculo de distancia entre 2 puntos.exe
+C:\Users\Adriana\Desktop\PRACTICA 3\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\bin\Debug\Calculo de distancia entre 2 puntos.pdb
+C:\Users\Adriana\Desktop\PRACTICA 3\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\obj\Debug\Calculo de distancia entre 2 puntos.csproj.AssemblyReference.cache
+C:\Users\Adriana\Desktop\PRACTICA 3\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\obj\Debug\Calculo_de_distancia_entre_2_puntos.Form1.resources
+C:\Users\Adriana\Desktop\PRACTICA 3\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\obj\Debug\Calculo_de_distancia_entre_2_puntos.Properties.Resources.resources
+C:\Users\Adriana\Desktop\PRACTICA 3\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\obj\Debug\Calculo de distancia entre 2 puntos.csproj.GenerateResource.cache
+C:\Users\Adriana\Desktop\PRACTICA 3\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\obj\Debug\Calculo de distancia entre 2 puntos.csproj.CoreCompileInputs.cache
+C:\Users\Adriana\Desktop\PRACTICA 3\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\obj\Debug\Calculo de distancia entre 2 puntos.exe
+C:\Users\Adriana\Desktop\PRACTICA 3\Calculo de distancia entre 2 puntos\Calculo de distancia entre 2 puntos\obj\Debug\Calculo de distancia entre 2 puntos.pdb
